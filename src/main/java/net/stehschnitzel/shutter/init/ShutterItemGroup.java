@@ -57,6 +57,9 @@ public class ShutterItemGroup {
         if (FabricLoader.getInstance().isModLoaded("goodending")) {
             registerGoodEnding(items);
         }
+        if (FabricLoader.getInstance().isModLoaded("regions_unexplored")) {
+            registerRegionsUnexplored(items);
+        }
         if (FabricLoader.getInstance().isDevelopmentEnvironment()) {
             registerCreate(items);
             registerEcologics(items);
@@ -71,6 +74,7 @@ public class ShutterItemGroup {
             registerSnowySpirit(items);
             registerUpdateAquatic(items);
             registerGoodEnding(items);
+            registerRegionsUnexplored(items);
         }
     }
 
@@ -164,6 +168,9 @@ public class ShutterItemGroup {
         items.add(BlockInit.MUDDY_OAK_SHUTTER);
     }
 
+    private static void registerRegionsUnexplored(ItemGroup.Entries items) {
+        items.add(BlockInit.PALM_SHUTTER);
+    }
 
     public static void registerItemGroups() {
 

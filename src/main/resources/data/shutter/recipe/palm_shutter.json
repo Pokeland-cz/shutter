@@ -1,12 +1,12 @@
 {
 	"type": "minecraft:crafting_shaped",
 	"pattern": [
-		"___",
-		"___"
+		"ppp",
+		"ppp"
 	],
 	"key": {
-		"_": {
-			"item": "beachparty:palm_slab"
+		"p": {
+			"item": "regions_unexplored:palm_slab"
 		}
 	},
 	"result": {

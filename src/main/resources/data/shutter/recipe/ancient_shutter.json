@@ -1,1 +1,24 @@
-{"type": "minecraft:crafting_shaped", "pattern": ["___", "___"], "key": {"_": {"item": "quark:ancient_planks_slab"}}, "result": {"id": "shutter:ancient_shutter", "count": 4}}
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "quark"
+      ]
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "___",
+    "___"
+  ],
+  "key": {
+    "_": {
+      "item": "quark:ancient_planks_slab"
+    }
+  },
+  "result": {
+    "id": "shutter:ancient_shutter",
+    "count": 4
+  }
+}
